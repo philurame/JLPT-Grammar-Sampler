@@ -1,2 +1,2 @@
 # JLPT-Grammar-Sampler
-it just samples
+[it just samples](https://philurame.github.io/JLPT-Grammar-Sampler/)

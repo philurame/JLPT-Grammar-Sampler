@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JLPT Grammar Sampler</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22%23f6f1e6%22/%3E%3Ccircle%20cx=%2232%22%20cy=%2232%22%20r=%2220%22%20fill=%22%23d6452d%22/%3E%3Cg%20fill=%22%23f6f1e6%22%3E%3Crect%20x=%2222%22%20y=%2230%22%20width=%224%22%20height=%2216%22%20rx=%222%22/%3E%3Crect%20x=%2238%22%20y=%2230%22%20width=%224%22%20height=%2216%22%20rx=%222%22/%3E%3Crect%20x=%2218%22%20y=%2228%22%20width=%2228%22%20height=%224%22%20rx=%222%22/%3E%3Crect%20x=%2216%22%20y=%2224%22%20width=%2232%22%20height=%224%22%20rx=%222%22/%3E%3Crect%20x=%2226%22%20y=%2234%22%20width=%2212%22%20height=%223%22%20rx=%221.5%22/%3E%3C/g%3E%3C/svg%3E">
+  <style>
+    :root{
+      /* “Japanese” inspired palette: sumi (ink), ai (indigo), shu (vermilion), washi (paper) */
+      --paper:#f6f1e6;
+      --paper2:#fbf7ef;
+      --ink:#161616;
+      --muted:#5f5b56;
+      --indigo:#1f3a5f;
+      --indigo2:#2b4b77;
+      --vermilion:#d6452d;
+
+      --border: rgba(22,22,22,.14);
+      --shadow: 0 18px 48px rgba(22,22,22,.14);
+      --r: 16px;
+
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono","Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      min-height:100vh;
+      font-family:var(--sans);
+      color:var(--ink);
+
+      /* Washi-ish paper: warm base + subtle fiber lines (pure CSS) */
+      background:
+        radial-gradient(900px 520px at 12% 14%, rgba(31,58,95,.10), transparent 62%),
+        radial-gradient(820px 520px at 86% 18%, rgba(214,69,45,.07), transparent 60%),
+        radial-gradient(780px 560px at 40% 95%, rgba(31,58,95,.06), transparent 62%),
+        repeating-linear-gradient(18deg, rgba(22,22,22,.020) 0 1px, transparent 1px 9px),
+        repeating-linear-gradient(90deg, rgba(22,22,22,.012) 0 1px, transparent 1px 13px),
+        linear-gradient(180deg, var(--paper), var(--paper2));
+      background-attachment: fixed;
+    }
+
+    .wrap{
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 22px 16px 44px;
+    }
+
+    header{
+      display:flex;
+      gap:12px;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      align-items:flex-start;
+      margin-bottom: 12px;
+    }
+
+    h1{
+      margin:0;
+      font-size: clamp(22px, 2.2vw, 30px);
+      letter-spacing:.3px;
+    }
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.60);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 13px;
+      white-space:nowrap;
+      box-shadow: 0 10px 24px rgba(22,22,22,.08);
+    }
+
+    .panel{
+      border: 1px solid var(--border);
+      border-radius: var(--r);
+      background: rgba(255,255,255,.62);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      backdrop-filter: blur(6px);
+    }
+
+    .bd{ padding: 14px; }
+
+    .controls{
+      display:grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      align-items:end;
+    }
+
+    @media (max-width: 980px){
+      .controls{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 640px){
+      .controls{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px){
+      .controls{ grid-template-columns: 1fr; }
+    }
+
+    label{
+      display:flex;
+      flex-direction:column;
+      gap:6px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    input[type="number"]{
+      width:100%;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(31,58,95,.25);
+      background: rgba(246,241,230,.65);
+      color: var(--ink);
+      outline: none;
+    }
+
+    input[type="number"]:focus{
+      border-color: rgba(31,58,95,.55);
+      box-shadow: 0 0 0 3px rgba(31,58,95,.16);
+      background: rgba(251,247,239,.78);
+    }
+
+    button{
+      appearance:none;
+      border: 1px solid rgba(214,69,45,.55);
+      background: linear-gradient(180deg, rgba(214,69,45,.92), rgba(214,69,45,.74));
+      color: #fff;
+      padding: 10px 12px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 13px;
+      line-height: 1;
+      height: 40px;
+      box-shadow: 0 12px 22px rgba(214,69,45,.16);
+    }
+
+    button:hover{ filter: brightness(1.02); }
+    button:active{ transform: translateY(1px); }
+    button:disabled{
+      opacity:.55;
+      cursor:not-allowed;
+      box-shadow: none;
+    }
+
+    .warn{
+      color: #6b3f33;
+      font-size: 13px;
+      margin-top: 10px;
+      display:none;
+    }
+
+    .results{
+      margin-top: 12px;
+      display:grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    @media (max-width: 720px){
+      .results{ grid-template-columns: 1fr; }
+    }
+
+    .card{
+      border: 1px solid rgba(31,58,95,.18);
+      border-radius: var(--r);
+      background:
+        radial-gradient(760px 260px at 0% 0%, rgba(31,58,95,.08), transparent 55%),
+        linear-gradient(180deg, rgba(251,247,239,.82), rgba(246,241,230,.62));
+      padding: 12px 12px 10px;
+      box-shadow: 0 10px 22px rgba(22,22,22,.10);
+      display:flex;
+      flex-direction:column;
+      gap: 8px;
+    }
+
+    .top{
+      display:flex;
+      gap: 10px;
+      justify-content: space-between;
+      align-items:flex-start;
+    }
+
+    .grammar{
+      font-family: var(--mono);
+      font-size: 15px;
+      word-break: break-word;
+    }
+
+    .badge{
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(31,58,95,.22);
+      background: rgba(31,58,95,.06);
+      color: var(--indigo2);
+      white-space: nowrap;
+    }
+
+    .meaning{
+      color: var(--ink);
+      opacity: .88;
+      line-height: 1.45;
+      font-size: 14px;
+      word-break: break-word;
+    }
+
+    .card button{
+      border: 1px solid rgba(31,58,95,.22);
+      background: rgba(31,58,95,.08);
+      color: var(--indigo);
+      height: auto;
+      padding: 8px 10px;
+      box-shadow: none;
+    }
+
+    .card button:hover{
+      background: rgba(31,58,95,.11);
+    }
+
+    .toast{
+      position: fixed;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%);
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.86);
+      box-shadow: 0 16px 40px rgba(22,22,22,.14);
+      color: var(--ink);
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .18s ease, transform .18s ease;
+      max-width: min(520px, calc(100vw - 24px));
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast.show{
+      opacity: 1;
+      transform: translateX(-50%) translateY(-2px);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <h1>JLPT Grammar Sampler</h1>
+      <div class="pill" id="status">Loading…</div>
+    </header>
+
+    <div class="panel">
+      <div class="bd">
+        <div class="controls">
+          <label>
+            N5
+            <input id="n5" type="number" min="0" max="50" step="1" value="1" />
+          </label>
+          <label>
+            N4
+            <input id="n4" type="number" min="0" max="50" step="1" value="1" />
+          </label>
+          <label>
+            N3
+            <input id="n3" type="number" min="0" max="50" step="1" value="1" />
+          </label>
+          <label>
+            N2
+            <input id="n2" type="number" min="0" max="50" step="1" value="0" />
+          </label>
+          <label>
+            N1
+            <input id="n1" type="number" min="0" max="50" step="1" value="0" />
+          </label>
+
+          <button id="sampleBtn" disabled>Sample</button>
+        </div>
+
+        <div class="warn" id="warn"></div>
+        <div class="results" id="results"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <script>
+    "use strict";
+
+    const CSV_PATH = "JLPT.csv";
+    const el = {
+      status: document.getElementById("status"),
+      n5: document.getElementById("n5"),
+      n4: document.getElementById("n4"),
+      n3: document.getElementById("n3"),
+      n2: document.getElementById("n2"),
+      n1: document.getElementById("n1"),
+      sampleBtn: document.getElementById("sampleBtn"),
+      results: document.getElementById("results"),
+      warn: document.getElementById("warn"),
+      toast: document.getElementById("toast"),
+    };
+
+    let byLevel = new Map();
+
+    function toast(msg){
+      el.toast.textContent = msg;
+      el.toast.classList.add("show");
+      clearTimeout(toast._t);
+      toast._t = setTimeout(() => el.toast.classList.remove("show"), 1100);
+    }
+
+    function clampInt(v, min, max){
+      const n = parseInt(String(v), 10);
+      if (Number.isNaN(n)) return min;
+      return Math.max(min, Math.min(max, n));
+    }
+
+    function escapeHTML(s){
+      return String(s)
+        .replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")
+        .replaceAll('"',"&quot;").replaceAll("'","&#039;");
+    }
+
+    function shuffleInPlace(a){
+      for (let i = a.length - 1; i > 0; i--){
+        const j = Math.floor(Math.random() * (i + 1));
+        const t = a[i]; a[i] = a[j]; a[j] = t;
+      }
+      return a;
+    }
+
+    // Simple CSV: lvl,grammar,meaning (optional header)
+    function parseSimpleCSV(text){
+      const lines = text.replaceAll("\r", "").split("\n").map(x => x.trim()).filter(Boolean);
+      if (lines.length === 0) return [];
+
+      const first = lines[0].toLowerCase();
+      const hasHeader = first === "lvl,grammar,meaning" || first === "level,grammar,meaning";
+      const dataLines = hasHeader ? lines.slice(1) : lines;
+
+      const rows = [];
+      for (const line of dataLines){
+        const parts = line.split(",");
+        if (parts.length < 3) continue;
+        const lvl = parts[0].trim();
+        const grammar = parts[1].trim();
+        const meaning = parts.slice(2).join(",").trim();
+        rows.push({ lvl, grammar, meaning });
+      }
+      return rows;
+    }
+
+    function indexByLevel(rows){
+      const m = new Map();
+      for (const r of rows){
+        if (!m.has(r.lvl)) m.set(r.lvl, []);
+        m.get(r.lvl).push(r);
+      }
+      return m;
+    }
+
+    function sampleGrammars(counts){
+      const picked = [];
+      const used = new Set();
+      const levels = Object.keys(counts);
+
+      for (const lvl of levels){
+        const want = clampInt(counts[lvl], 0, 999);
+        if (want === 0) continue;
+
+        const pool0 = byLevel.get(lvl) || [];
+        const pool = pool0.filter(x => !used.has(x.grammar));
+        const copy = pool.slice();
+        shuffleInPlace(copy);
+
+        const take = Math.min(want, copy.length);
+        for (let i = 0; i < take; i++){
+          const r = copy[i];
+          picked.push({ lvl: r.lvl, grammar: r.grammar, meaning: r.meaning });
+          used.add(r.grammar);
+        }
+      }
+      return picked;
+    }
+
+    function render(items){
+      el.results.innerHTML = items.map(item => {
+        const copyText = `${item.grammar} — ${item.meaning} (${item.lvl})`;
+        return `
+          <article class="card">
+            <div class="top">
+              <div class="grammar">${escapeHTML(item.grammar)}</div>
+              <div class="badge">${escapeHTML(item.lvl)}</div>
+            </div>
+            <div class="meaning">${escapeHTML(item.meaning)}</div>
+            <div style="display:flex; justify-content:flex-end; margin-top:auto;">
+              <button data-copy="${escapeHTML(copyText)}">Copy</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      for (const btn of el.results.querySelectorAll("button[data-copy]")){
+        btn.addEventListener("click", async () => {
+          const txt = btn.getAttribute("data-copy") || "";
+          try{
+            await navigator.clipboard.writeText(txt);
+            toast("Copied");
+          }catch{
+            const ta = document.createElement("textarea");
+            ta.value = txt;
+            ta.style.position = "fixed";
+            ta.style.left = "-9999px";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+            toast("Copied");
+          }
+        });
+      }
+    }
+
+    function setWarn(msg){
+      if (!msg){
+        el.warn.style.display = "none";
+        el.warn.textContent = "";
+        return;
+      }
+      el.warn.style.display = "block";
+      el.warn.textContent = msg;
+    }
+
+    function getCounts(){
+      return {
+        N5: clampInt(el.n5.value, 0, 50),
+        N4: clampInt(el.n4.value, 0, 50),
+        N3: clampInt(el.n3.value, 0, 50),
+        N2: clampInt(el.n2.value, 0, 50),
+        N1: clampInt(el.n1.value, 0, 50),
+      };
+    }
+
+    function doSample(){
+      setWarn("");
+      const counts = getCounts();
+      const wanted = counts.N5 + counts.N4 + counts.N3 + counts.N2 + counts.N1;
+
+      const items = sampleGrammars(counts);
+      render(items);
+
+      if (items.length < wanted){
+        setWarn(`Only sampled ${items.length}/${wanted}.`);
+      }
+    }
+
+    async function loadDB(){
+      el.status.textContent = "Loading…";
+      el.sampleBtn.disabled = true;
+
+      try{
+        const res = await fetch(CSV_PATH, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+
+        const rows = parseSimpleCSV(text);
+        byLevel = indexByLevel(rows);
+
+        el.status.textContent = "Ready";
+        el.sampleBtn.disabled = rows.length === 0;
+        if (rows.length === 0) setWarn("No rows parsed from CSV.");
+      }catch(e){
+        el.status.textContent = "Error";
+        setWarn(String(e && e.message ? e.message : e));
+      }
+    }
+
+    el.sampleBtn.addEventListener("click", doSample);
+    loadDB();
+  </script>
+</body>
+</html>

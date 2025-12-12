@@ -1,0 +1,832 @@
+JLPT,bunpo,meaning
+N5,ちゃいけない・じゃいけない,must not do (spoken Japanese)
+N5,だ・です,"to be (am, is, are, were, used to)"
+N5,だけ,only; just; as much as
+N5,だろう,I think; it seems; probably; right?
+N5,で,in; at; on; by; with; via
+N5,でも,but; however
+N5,でしょう,I think; it seems; probably; right?
+N5,どんな,what kind of; what sort of
+N5,どうして,why; for what reason; how
+N5,どうやって,how; in what way; by what means
+N5,が,subject marker; however; but
+N5,があります,there is; is (non-living things)
+N5,がほしい,to want something
+N5,がいます,there is; to be; is (living things)
+N5,ほうがいい,had better; it'd be better to; should~
+N5,い-adjectives,i-adjectives
+N5,一番,the most; the best
+N5,一緒に,together
+N5,いつも,always; usually; habitually
+N5,じゃない・ではない,to not be (am not; is not; are not)
+N5,か,question particle
+N5,か〜か,or
+N5,から,because; since; from
+N5,方,the way of doing something; how to do
+N5,けど,but; however; although
+N5,けれども,but; however; although
+N5,まだ,still; not yet
+N5,まだ〜ていません,have not yet
+N5,まで,until ~; as far as ~; to (an extent); even ~
+N5,前に,before ~; in front of ~
+N5,ませんか,would you; do you want to; shall we~
+N5,ましょう,let's ~; shall we ~
+N5,ましょうか,shall I ~; used to offer help to the listener
+N5,も,too; also; as well
+N5,もう,already; anymore; again; other
+N5,な-adjectives,na-adjectives
+N5,なあ,"sentence ending particle; confirmation; admiration, etc"
+N5,ないで,without doing~ ; To do [B] without doing [A]
+N5,ないでください,please don't do
+N5,なくてもいい,don't have to
+N5,なくちゃ,must do; need to; gotta do
+N5,なくてはいけない,must do; need to do
+N5,なくてはならない,must do; need to do
+N5,なる,to become
+N5,んです,to explain something; show emphasis
+N5,ね,isn't it? right? eh?
+N5,に,destination particle; in; at; on; to
+N5,にいく,go to do
+N5,にする,to decide on
+N5,に/へ,to (indicates direction / destination)
+N5,の,possessive particle
+N5,のです,to explain something; show emphasis
+N5,のが下手,to be bad at doing something
+N5,のが上手,to be good at
+N5,のが好き,to like doing something
+N5,の中で[A]が一番,"out of this group, [A] is best"
+N5,ので,because of; given that; since
+N5,を,object marker particle
+N5,をください,please give me~
+N5,しかし,but; however
+N5,すぎる,too much
+N5,たことがある,to have done something before
+N5,たい,want to do something
+N5,たり〜たり,do such things as A and B
+N5,てある,is/has been done (resulting state)
+N5,ている,ongoing action or current state
+N5,てから,after doing~
+N5,てください,please do
+N5,てはいけない,must not; may not; cannot
+N5,てもいいです,is OK to..; is alright to..; may I..?
+N5,と,and; with; as; connecting particle
+N5,とき,when; at this time
+N5,とても,very; awfully; exceedingly
+N5,つもり,plan to ~; intend to ~
+N5,は,topic marker
+N5,は〜より・・・です,[A] is more ~ than [B]
+N5,はどうですか,how about; how is
+N5,や,and; or; connecting particle
+N5,よ,you know; emphasis (ending particle)
+N5,より〜ほうが,[A] is more than [B]
+N4,間,while; during; between
+N4,間に,while/during~ something happened
+N4,あまり～ない,"not very, not much"
+N4,後で,after ~; later
+N4,ば,conditional form; If [A] then [B]
+N4,場合は,in the event of; in the case that
+N4,ばかり,only; nothing but
+N4,だけで,just by; just by doing
+N4,出す,to suddenly begin; to suddenly appear
+N4,でございます,to be (honorific)
+N4,でも,... or something
+N4,ではないか,right?; isn't it?
+N4,が必要,need; necessary
+N4,がする,to smell; hear; taste
+N4,がり,personality; tend to~; sensitivity towards~
+N4,がる・がっている,to show signs of; to appear; to feel
+N4,ございます,"to be, to exist (polite form of いる/ある)"
+N4,始める,to start; to begin to ~
+N4,はずだ,it must be; it should be (expectation)
+N4,はずがない,cannot be (impossible)
+N4,必要がある,need to; it is necessary to
+N4,意向形,volitional form; let's do ~
+N4,いらっしゃる,to be; to come; to go (polite version)
+N4,いたします,to do (polite form of する)
+N4,じゃないか,right? isn't it? let's~; confirmation
+N4,かどうか,whether or not
+N4,かしら,I wonder
+N4,かい,turns a sentence into a yes/no question
+N4,かもしれない,might; perhaps; indicates possibility
+N4,かな,I wonder; should I?
+N4,から作る,made from; made with
+N4,きっと,surely; undoubtedly; certainly; likely
+N4,頃,around; about; when
+N4,こと,Verb nominalizer
+N4,ことがある,there are times when
+N4,ことができる,can; able to
+N4,ことになる,It has been decided that..; it turns out ~
+N4,ことにする,to decide on
+N4,くする,to make something ~
+N4,急に,suddenly
+N4,までに,by; by the time; indicates time limit
+N4,まま,as it is; current state; without changing
+N4,または,both; or; otherwise; choice of [A] or [B]
+N4,みたいだ,"like, similar to, resembling"
+N4,みたいな,"like, similar to"
+N4,みたいに,"like, similar to"
+N4,も,as many as; as much as; up to; nearly
+N4,な,don’t ~ (order somebody to not do ~)
+N4,など,"such as, things like"
+N4,ながら,while; during; as; simultaneously
+N4,なかなか～ない,not easy to; struggling to; not able to~
+N4,なければいけない,must do something; have to do something
+N4,なければならない,must do something; have to do something
+N4,なら,if; in the case that ~
+N4,なさい,do this (soft/firm command)
+N4,なさる,to do (honorific)
+N4,に気がつく,to notice; to realize
+N4,にみえる,to look; to seem; to appear
+N4,にする,to make something ~
+N4,にくい,difficult to do
+N4,の中で,"in, among"
+N4,のに,"although, in spite of, even though"
+N4,のに,to (do something); in order to
+N4,のは〜だ,[A] is [B]; the reason for [A] is [B]
+N4,お～ください,please do (honorific)
+N4,お～になる,to do (honorific)
+N4,おきに,"repeated at intervals, every"
+N4,終わる,to finish; to end
+N4,られる,potential form; ability/inability to do ~
+N4,らしい,it seems like; I heard; apparently~
+N4,さ,-ness ; nominalizer for adjective
+N4,さっき,some time ago; just now
+N4,させられる,causative-passive; to be made to do ~
+N4,させる,causative form; to make/let somebody do
+N4,させてください,please let me do
+N4,さすが,as one would expect; as is to be expected
+N4,し,and; and what’s more; emphasis
+N4,そんなに,so much; so; like that
+N4,それでも,but still; and yet; even so
+N4,そうだ,I heard that; it is said that
+N4,そうだ,looks like; appears like
+N4,そうに・そうな,seems like; looks like
+N4,たばかり,just finished; something just occurred
+N4,たところ,"just finished doing, was just doing"
+N4,他動詞 & 自動詞,Transitive & Intransitive Verbs
+N4,たがる,wants to do~ (third person)
+N4,たら,"if, after, when"
+N4,たらどう,why don't you
+N4,たらいいですか,what should I do?; seeking instruction
+N4,て / で,"conjunctive; so; because of [A], [B]..."
+N4,てあげる,to do for; to do a favor
+N4,てほしい,I want you to; need you to~
+N4,ていく,to start; to continue; to go on
+N4,ていた,was doing something (past continuous)
+N4,ていただけませんか,could you please
+N4,てくれる,to do a favor; do something for someone
+N4,てくる,to do… and come back; to continue
+N4,てみる,try doing
+N4,てもらう,to get somebody to do something
+N4,ておく,to do something in advance
+N4,てしまう / ちゃう,"to do something by accident, to finish"
+N4,てすみません,I’m sorry for
+N4,てやる,to do for; to do a favor (casual)
+N4,てよかった,I’m glad that..
+N4,ているところ,in the process of doing
+N4,ても,even; even if; even though
+N4,と,"whenever [A] happens, [B] also happens"
+N4,と言ってもいい,you could say; one might say; I'd say
+N4,という,called; named; that
+N4,ということ,convert phrase into noun
+N4,と言われている,it is said that...
+N4,と聞いた,I heard...
+N4,と思う,to think…; I think…; you think…
+N4,とか～とか,among other things; such as; like
+N4,ところ,just about to; on the verge of doing ~
+N4,続ける,continue to; keen on
+N4,って,named; called
+N4,受身形,passive form; passive voice
+N4,は〜が… は,[A] but [B]; however; comparison
+N4,やすい,easy to; likely to; prone to; a tendency to~
+N4,やっと,at last; finally; barely; narrowly
+N4,より,than; rather than; more than
+N4,予定だ,"plan to, intend to"
+N4,ようだ,appears; seems; looks as if
+N4,ように / ような,like; as; similar to
+N4,ようになる,to reach the point that; to turn into
+N4,ようにする,to try to; to make sure that
+N4,ようと思う,thinking of doing; planning to
+N4,ぜひ,by all means; certainly; definitely
+N4,全然～ない,(not) at all
+N4,づらい,difficult to do
+N3,上げる,to finish doing~
+N3,あまり,so much… that
+N3,あまりにも,too…; so much… that; excessively~
+N3,合う,do something together
+N3,ばいい,"should, can, it’d be good if"
+N3,ばよかった,"should have, would have been better if~"
+N3,ば～ほど,the more… the more
+N3,ば～のに,would have; should have; if only~
+N3,ばかりで,only; just (negative description)
+N3,ばかりでなく,not only.. but also; as well as
+N3,べきだ,should do~; must do~
+N3,べきではない,should not do~; must not do~
+N3,別に～ない,"not really, not particularly"
+N3,ぶりに,for the first time in (period of time)
+N3,中,currently; during; throughout
+N3,だけ,as much as~
+N3,だけでなく,not only… but also
+N3,だけど,however; but
+N3,だらけ,full of; covered with; a lot of~
+N3,どんなに～ても,no matter how (much)
+N3,どうしても,no matter what; at any cost; after all
+N3,ふりをする,to pretend; to act as if~
+N3,ふと,suddenly; accidentally; unexpectedly
+N3,がち,tend to; tendency to; frequently; often~
+N3,がたい,very difficult to; impossible to
+N3,気味,-like; -looking; -looked; tending to
+N3,ごとに,each; every; at intervals of
+N3,ほど,degree; extent; bounds; upper limit
+N3,ほど～ない,is not as… as
+N3,一度に,all at once
+N3,いくら～ても,no matter how~
+N3,一方だ,more and more; continue to
+N3,一体,emphasis; what on earth?
+N3,じゃない,maybe; most likely; confirmation
+N3,か何か,or something
+N3,かける,half-; not yet finished; in the middle of~
+N3,から〜にかけて,through; from [A] to [B]
+N3,代わりに,instead of; in exchange for~
+N3,結果,as a result of; after
+N3,結局,after all; eventually; in the end
+N3,決して～ない,never; by no means
+N3,切れない,unable to do; too much to finish
+N3,きり,only; just; since; after
+N3,切る,to do something completely to the end
+N3,っけ,casual suffix to confirm something
+N3,込む,Move inside; do a long time
+N3,こそ,for sure; precisely; definitely
+N3,こと,(must) do
+N3,ことから,from the fact that~
+N3,ことになっている,to be expected to; it has been decided~
+N3,ことはない,there is no need to; no possibility that~
+N3,ことは～が,although; but
+N3,くらい・ぐらい,approximately; about; to the extent
+N3,くせに,although~; despite the fact that~
+N3,まるで,as if; as though; just like
+N3,まさか,there's no way; that's impossible
+N3,めったに～ない,hardly; rarely; seldom
+N3,も～ば～も,and; also; as well; either/or; neither
+N3,もしかしたら,perhaps; maybe; perchance; by chance
+N3,もしも〜たら,if; in the case; supposing~
+N3,向け,intended for; aimed at~
+N3,向き,suitable for~
+N3,むしろ,rather; instead; better
+N3,ながらも,but; although; despite
+N3,ないことはない,can do~; is not impossible to~
+N3,ないと,must do; unless/if you don't~
+N3,なかなか,quite~; pretty~; rather~; just not ~
+N3,なんか / なんて,examples; modesty; make light of~
+N3,直す,to do something again; to do over
+N3,なるべく,as much as possible
+N3,なぜなら,because; the reason is
+N3,んだって,I hear that; heard that~
+N3,に違いない,I’m sure/ certain; no doubt that
+N3,に反して,against; contrary to; in contrast to
+N3,にかけて,over (a period); concerning; regarding~
+N3,に関する,about; regarding; related to
+N3,にかわって,instead of~; replacing~; on behalf of~
+N3,に比べて,compared to~; in comparison to~
+N3,に慣れる,to be used to something
+N3,において,in; at (place); regarding~; as for~
+N3,にしたがって,as; therefore; in accordance with
+N3,にしても,even if; even though; regardless of
+N3,にしては,for; considering it’s
+N3,に対して,towards; against; regarding~
+N3,にとって,to; for; concerning; regarding~
+N3,について,concerning; regarding; about; on
+N3,につれて,as; in proportion to; with; as… then…
+N3,には,for the purpose of; in order to~
+N3,によると /によれば,according to~
+N3,によって / による,by means of; due to; because of~
+N3,のでしょうか,ask a question in a polite way
+N3,を中心に,focused on; centered on
+N3,をはじめ,for example; starting with
+N3,を込めて,filled with; full of
+N3,を通じて /を通して,through; via; throughout; by
+N3,おかげで,thanks to ...; owing to ...; because of ...
+N3,っぱなし,leaving (something) on / still in use
+N3,っぽい,seems; somewhat; -ish; easily does~;
+N3,さえ,even; so much as; not even
+N3,さえ～ば,if only; as long as
+N3,際に,when; at the time of; in the case of
+N3,最中に,while; during; in the middle of
+N3,さらに,furthermore; again; more and more
+N3,さて,conjunction: well; now; then
+N3,せいで,because of; due to; as a result of~
+N3,せいぜい,at the most; at best; to the utmost
+N3,しばらく,for a moment; for a while
+N3,しかない,have no choice but~
+N3,そのために,hence; for that reason; because of~
+N3,それとも,or; or else
+N3,そうもない,very unlikely to~; showing no signs of~
+N3,すでに,something has already been done
+N3,すなわち,in other words; namely
+N3,数量 + は,at least
+N3,たものだ,used to do; would often do
+N3,たとたん,as soon as; just as
+N3,たびに,whenever; every time
+N3,ために,for; in order to; for the benefit of
+N3,確かに,"surely, certainly"
+N3,たて,just done; freshly done; newly done
+N3,たとえ～ても,even if… is the case
+N3,例えば,for example
+N3,たって,even if; even though; no matter how
+N3,てばかりいる,only; nothing but~
+N3,てごらん,(please) try to; (please) look
+N3,てはじめて,not until; only after [x] did I
+N3,てからでないと,must first do; cannot do without~
+N3,てしょうがない,can't help but~; very; extremely
+N3,て済む,sufficient by; resolve by~
+N3,てはいけないから,in order to not~
+N3,ている場合じゃない,this is no time to be doing~
+N3,的,change noun into na-adjective
+N3,ても始まらない,even if you... it’s no use;
+N3,てもかまわない,it doesn't matter if ~
+N3,てもしょうがない,there's no point to~; it's no use to~
+N3,と言えば,speaking of; when you talk of~
+N3,といい / たらいい,it would be nice if; should; I hope~
+N3,といっても,although I say; although one might say~
+N3,ということだ,I heard; it means~; in other words~
+N3,というのは,this means~; because~; that is to say
+N3,と言うと,speaking of; when you say~
+N3,というより,rather than~
+N3,とみえる / とみえて,it seems that~
+N3,とすれば,in the case of~; assuming~; if A then B
+N3,と共に,together with; at the same time as
+N3,途中で,on the way; in the middle of~
+N3,ところで,by the way~
+N3,ところが,even so; however; even though~
+N3,とおりに,in the same way as; in the way; as~
+N3,通す,to do until the end; to continually do
+N3,として,as~; in the role of~
+N3,とても～ない,cannot possibly be; hardly~
+N3,とは限らない,not necessarily so; is not always true
+N3,つい,accidentally; unintentionally
+N3,ついに,finally ~; at last ~; in the end
+N3,ついでに,"while, incidentally, at the same time"
+N3,つまり,in other words; in summary; in short
+N3,つもりだった,I thought I~; I believe I did~
+N3,つもりで,with the intention of doing~
+N3,うちに,while; before~
+N3,上で,upon; after; when; for; in order to
+N3,上に,as well; not only… but also
+N3,は別として,aside from; whether or not~
+N3,はもちろん,not to mention; not only; but also~
+N3,は～で有名,famous for~
+N3,わけだ,for that reason; no wonder
+N3,わけではない,it doesn’t mean that~
+N3,わけがない,there is no way that~
+N3,わけにはいかない,must not; cannot afford to; must~
+N3,割に,considering; relatively; unexpectedly
+N3,わざと,on purpose; intentionally~
+N3,わざわざ,to go to the trouble of
+N3,よりも,rather than~; more than~
+N3,ようがない,there is no way to; it’s impossible to~
+N3,ような気がする,have a feeling that; feels like; seems like
+N3,ように,"in order to, so that~"
+N3,ように見える,to look; to seem; to appear~
+N3,ようとしない,not try to; not make an effort to~
+N3,ようとする,try to; attempt to; be about to~
+N3,ずに,without doing~
+N3,ずにはいられない,can’t help but feel; can’t help but do
+N3,ずつ,apiece; each; at a time
+N2,あげく,to end up; in the end; finally; after all
+N2,あるいは,or; either; maybe; perhaps; possibly
+N2,ばかり,"about, approximately"
+N2,ばかりだ,continue to (go in negative direction)
+N2,ばかりか,not only.. but also; as well as
+N2,ばかりに,simply because; on account of
+N2,ちなみに,by the way; incidentally
+N2,ちっとも～ない,(not) at all; (not) in the least
+N2,だけあって,being the case; precisely because
+N2,だけましだ,it’s better than; should feel grateful for
+N2,だけに,being the case; precisely because
+N2,だけのことはある,as expected of; not for nothing
+N2,だけは,to do all that one can
+N2,だって,because; but; after all; even; too
+N2,でしかない,merely; nothing but; no more than
+N2,どころではない,not the time for; far from
+N2,どころか,far from; anything but; let alone
+N2,どうやら,apparently; seems like; somehow
+N2,どうせ,anyhow; in any case; at any rate
+N2,得ない,unable to; cannot; it is not possible to~
+N2,得る,can; to be able to; is possible to~
+N2,再び,again; once more
+N2,ふうに,this way; that way; in such a way; how
+N2,がきっかけで,as a result of; taking advantage of
+N2,げ,looks like; seems like; appears to
+N2,逆に,conversely; on the contrary
+N2,反面,"while, although; on the other hand"
+N2,果たして,as was expected; sure enough; really
+N2,一応,more or less; pretty much; roughly
+N2,以外,with the exception of; excepting
+N2,以上に,more than; not less than; beyond
+N2,以上は,because; since; seeing that
+N2,いきなり,abruptly; suddenly; all of a sudden
+N2,一気に,in one go; without stopping; all at once
+N2,一方で,"on one hand, on the other hand"
+N2,いわゆる,what is called; as it is called; so-called
+N2,いよいよ,at last; finally; beyond doubt
+N2,上,for the sake of; from the standpoint of
+N2,かのように,as if; just like
+N2,かと思ったら,just when; no sooner than
+N2,か～ないかのうちに,just as; right after; as soon as
+N2,かえって,on the contrary; rather; all the more
+N2,限り,as long as; while… is the case; as far as
+N2,甲斐がある,it’s worth one’s efforts to do something
+N2,かねない,(someone) might do something
+N2,かねる,unable to do something; can’t do~
+N2,から言うと,in terms of; from the point of view of
+N2,からこそ,precisely because
+N2,から見ると,from the point of view of; judging from
+N2,からには,now that; since; so long as; because
+N2,からして,judging from; based on; since; from
+N2,からすると,judging from; considering
+N2,からと言って,just because; even if; even though~
+N2,っこない,no chance of; definitely not possible
+N2,ことだ,should do~ (suggestions or advice)
+N2,ことだから,because; since~
+N2,ことか,how…!; what…!
+N2,ことなく,without doing something even once
+N2,ことに,emphasize speaker's feelings
+N2,ことにはならない,just because… doesn’t mean~
+N2,くせして,although~; despite the fact that~
+N2,まだしも,rather; better
+N2,まい,will not; intend not to
+N2,ままに,"as, to do as~"
+N2,全く～ない,not at all~
+N2,もかまわず,without caring; without worrying
+N2,も当然だ,it’s only natural; no wonder
+N2,もの / もん,because; reason/ excuse/dissatisfaction
+N2,ものだ,describe feeling; express memories
+N2,ものだから,so; therefore; the reason for something
+N2,ものではない,shouldn’t do something; it’s impossible
+N2,ものがある,there is such a thing; to be the case
+N2,ものか / もんか,as if; there's no way~
+N2,ものなら,"if [A] is possible, then [B]"
+N2,ものの,but; although; even though~
+N2,もっとも,but then; although; though~
+N2,もう少しで,"almost; nearly, close to~"
+N2,ないではいられない,can’t help but feel; can’t help but do
+N2,ないことには～ない,unless you~
+N2,中を /中では,in; on; in the midst of; when; while~
+N2,なくはない,it’s not that; I may (double negative)
+N2,なくて済む,get by without doing~
+N2,何も～ない,nothing; (not) ~ at all
+N2,なお,still; yet; furthermore; in addition~
+N2,ねばならない,have to do; must; should~
+N2,にあたって,at the time; on the occasion of~
+N2,にほかならない,nothing but; none other than~
+N2,に限らず,not just; not only.. but also~
+N2,に限る,is best; nothing is better than~
+N2,に限って,only; in particular~
+N2,に関わらず,in spite of; regardless of~
+N2,に関わる,to relate to; to have to do with
+N2,に決まっている,certainly; I’m sure/certain that
+N2,に越したことはない,"it’s best that, nothing better than"
+N2,に応えて,in response to
+N2,に加えて,in addition
+N2,に基づいて,based on; on the basis of
+N2,に向かって,to face; to go towards; to head to
+N2,に応じて,depending on; in accordance with
+N2,に際して,on the occasion of; at the time of
+N2,に先立ち,before; prior to
+N2,にせよ/ にしろ,even if; regardless; whether... or
+N2,にしろ～にしろ,whether… or~
+N2,にしたら,from one’s perspective
+N2,にしても,regardless of whether
+N2,に沿って,along with; in accordance with
+N2,に相違ない,without a doubt; certain; sure
+N2,に過ぎない,no more than; just; merely; only~
+N2,に伴って,as; due to; with; along with; following
+N2,につけ,every time; whenever; as; whether
+N2,につき,due to; because of; per; each
+N2,にわたって,throughout; over a period of
+N2,にも関わらず,despite; in spite of; nevertheless
+N2,にて,"in, at, with, by (formal particle)"
+N2,のももっともだ,no wonder; …is only natural
+N2,の下で,under; with~
+N2,の上では,according to; from the viewpoint of~
+N2,のみならず,not only; besides; as well as~
+N2,ぬ,negative verb conjugation (traditional)
+N2,抜きにして,without; leaving out; cutting out~
+N2,抜く,from beginning to end; completely
+N2,を契機に,as a good opportunity/chance to
+N2,をめぐって,concerning; in regard to~
+N2,をもとに,based on; derived from; building on
+N2,を除いて,except; with the exception of
+N2,を問わず,regardless of; irrespective of; no matter
+N2,お～願う,please do; could you please~
+N2,おまけに,to make matters worse; what's more
+N2,恐らく,perhaps; likely; probably; I dare say~
+N2,恐れがある,it is feared that; to be in danger of
+N2,及び,and; as well as~
+N2,ろくに～ない,not well; not enough; improperly
+N2,幸いなことに,fortunately; luckily; thankfully~
+N2,せいか,perhaps because~
+N2,せっかく,especially; (thank you for) troubling to
+N2,せめて,at least; at most~
+N2,次第,"as soon as, dependent upon"
+N2,次第で,depending on; so~
+N2,次第に,gradually; in sequence; in order
+N2,しかも,moreover; furthermore; what’s more~
+N2,その上,besides; in addition; furthermore~
+N2,それなのに,and yet; despite this; but even so~
+N2,それなら,if that’s the case; if so~
+N2,それにしても,nevertheless; at any rate; even so
+N2,そう言えば,come to think of it~
+N2,そうすると,having done that; if that is done
+N2,末に,finally; after; following; at the end
+N2,少しも～ない,not one bit; not even a little~
+N2,少なくとも,at least~
+N2,直ちに,at once; immediately; directly
+N2,たまえ,do~; order somebody to do something
+N2,てばかりはいられない,can’t keep doing~
+N2,てでも,even if I have to; by all means~
+N2,て以来,since; henceforth~
+N2,ていては,if one keeps doing~
+N2,てこそ,now that; since (something happened)
+N2,てまで,even; will go far so as to~
+N2,てならない,can't help but; dying to; extremely~
+N2,てたまらない,can't help but; dying to; extremely~
+N2,て当然だ,natural; as a matter of course
+N2,ては / では,whenever; if; when~; repetitive action
+N2,てはいられない,can’t afford to; unable to~
+N2,てはならない,must not; cannot; should not~
+N2,ては～ては,repetitive situations/actions
+N2,と同時に,at the same time as; while
+N2,といった,like; such as~
+N2,というふうに,in such a way that~
+N2,ということは,that is to say; in other words~
+N2,というものだ,something like; something called~
+N2,というものではない,there is no guarantee that~
+N2,と考えられる,one can think that; it is conceivable that
+N2,とか（で）,I heard that~
+N2,とっくに,long ago; already; a long time ago
+N2,ところだった,was just about to do something
+N2,ところに,at the time; just as I was~
+N2,ところを見ると,judging from; seeing that~
+N2,とも,even if; no matter; though~
+N2,としても,assuming; even if~
+N2,つつ,while; even though; despite~
+N2,つつある,to be doing; in the process of doing~
+N2,上は,now that; since; as long as~
+N2,はもとより,also; let alone; from the beginning
+N2,はともかく,anyhow; anyway; regardless
+N2,わずかに,slightly; only; barely; narrowly~
+N2,やがて,before long; soon; almost; eventually~
+N2,やら～やら,such things as A and B; and so on~
+N2,よほど / よっぽど,very; greatly; much; to a large extent
+N2,より [2],"from~ (a time, place, or person)"
+N2,よりほかない,to have no choice but~
+N2,ようでは,if~ (bad result)
+N2,ようではないか,let’s do (something); why don’t we~
+N2,ようか～まいか,whether or not; considering options
+N2,要するに,in short; in a word; to sum up
+N2,ざるを得ない,cannot help (doing); have no choice but
+N2,ずに済む,get by without doing~
+N1,敢えて,dare to; deliberately; purposely ~
+N1,あくまでも,to the end; persistently; is still very ~
+N1,案の定,just as one thought; sure enough
+N1,あらかじめ,beforehand; in advance; previously
+N1,あっての,which can exist solely due to
+N1,ばこそ,only because ~
+N1,ばそれまでだ /たらそれまでだ,if… then it’s over
+N1,べからず / べからざる,must not; should not; do not ~
+N1,べく,in order to; for the purpose of ~
+N1,べくもない,cannot possibly be ~
+N1,べくして,as it is bound to (happen)
+N1,びる / びて / びた,to seem to be; to appear; to behave as ~
+N1,ぶり / っぷり,style; manner; way
+N1,ぶる / ぶって / ぶった,behaving like; to pretend / act like ~
+N1,だに / だにしない,even; not even ~
+N1,だの〜だの,and; and the like; and so forth ~
+N1,だろうに,"(1) surely..., but ~ (2) should have ~"
+N1,であれ / であろうと,whoever; whatever; however; even ~
+N1,であれ〜であれ,whether [A] or [B]
+N1,でもあり〜でもある,to also be; both… and ~
+N1,でも何でもない /くも何ともない,not in the least; nothing like that
+N1,でなくてなんだろう,must be; is definitely ~
+N1,ではあるまいか,isn't it; I wonder if it’s not ~
+N1,ではあるまいし,it’s not like; it isn’t as if ~
+N1,では済まない,it doesn’t end with just ~
+N1,どうにも〜ない,not … by any means
+N1,が早いか,no sooner than; as soon as ~
+N1,が/も〜なら、〜も〜だ,negative connection/comparison
+N1,がましい,look like; sound like; somewhat like ~
+N1,がてら,while; at the same time; coincidentally
+N1,ごとき/ごとく/ごとし,like; as if; the same as ~
+N1,ぐるみ,together (with); -wide
+N1,羽目になる,to get stuck with (unpleasant)
+N1,ほどのことではない,it's not worth; no need to ~
+N1,ほうがましだ,better than; would rather ~
+N1,放題,doing as one pleases; uncontrolled
+N1,いかんだ / いかんでは/ いかんによっては,in accordance with; depending on ~
+N1,いかんにかかわらず /いかんによらず /いかんをとわず,regardless of; whether or not ~
+N1,いかなる,any kind of; every; whatever
+N1,いかに,how; in what way; to what extent
+N1,いかにも,indeed; really; just (like); very ~
+N1,いずれにしても / いずれにしろ / いずれにせよ,anyhow; anyway; in any case ~
+N1,じみた,to become; to appear like; to look like ~
+N1,か否か,whether or not ~
+N1,かと思いきや,contrary to expectations
+N1,限りだ,to feel strongly
+N1,甲斐もなく,despite; even though ~
+N1,可能性がある,may/might; there’s a possibility that ~
+N1,からある / からする/ からの,at least; as much as; as many as ~
+N1,かれ〜かれ,sooner or later; more or less
+N1,かたがた,while; at the same time; incidentally ~
+N1,かたわら,while; at the same time; in addition
+N1,かつて,once; before; formerly; former; ex-
+N1,嫌いがある,bad habit; to have a tendency to ~
+N1,切りがない,endless; boundless; there’s no end to ~
+N1,きっての,the most / greatest … of all
+N1,極まる / 極まりない,extremely; very ~
+N1,こそあれ,although; even though ~
+N1,こそすれ,and; although; but ~
+N1,こそ「〜が・けれど」,but; although (emphasis)
+N1,ことごとく,altogether; entirely; completely ~
+N1,ことこの上ない / この上ない / この上なく,the most of all; the best; nothing is more ... than ~
+N1,こともあって,partly because; also because of ~
+N1,ことなしに,without doing something
+N1,ことのないように,so as not to; to not ~
+N1,こととて,because; since ~
+N1,くらいなら,rather than (do ...)
+N1,くらいのものだ,only (emphasis)
+N1,までだ / までのことだ,only; just; nothing else
+N1,までもない / までもなく,there's no need to; not necessary to ~
+N1,まじき,should not; must not ~
+N1,まくる,to do over and over again
+N1,まみれ,covered with; stained; smeared with ~
+N1,まるっきり,completely; totally; (not) at all ~
+N1,めく,seems; show signs of ~
+N1,も同然だ,just like; same as~
+N1,もさることながら,not only... but also ~
+N1,もしないで,without even doing ~
+N1,もはや,already; now; no longer; not anymore
+N1,もので,because; for that reason
+N1,ものを,if only (regret)
+N1,ものと思われる /ものと見られる,to think; to suppose; it is believed/expected that ~
+N1,ものとする,shall; to assume; understood as ~
+N1,ものとして,to assume; to suppose ~
+N1,もしくは,or; otherwise
+N1,んばかりに,as if; as though ~
+N1,んがために,in order to ~
+N1,ながらに / ながらの,while; without change
+N1,ないまでも,not to say; does not reach the level of~
+N1,ないものでもない,is not entirely impossible
+N1,ないものか /ないものだろうか,isn't there; can’t we…?; can’t I…?
+N1,ないとも限らない,not necessarily; maybe; might ~
+N1,なくしては,cannot do without ~
+N1,並み,average; equal to; on par with ~
+N1,なんという / なんと/ なんて,"how (beautiful, etc.); what a ~"
+N1,何しろ,anyway; because; as you know ~
+N1,ならでは,distinctive of; uniquely applying to ~
+N1,ならいざしらず /はいざしらず,I don't know about ... but ~
+N1,なり,as soon as; right after ~
+N1,なりに / なりの,suitable; in one's own way/style
+N1,なりとも,at least; even just a little
+N1,なり〜なり,[A] or [B] or something; for instance ~
+N1,なしに / なしで,without; without doing ~
+N1,に,and; in addition to
+N1,に値する,to be worth; to be worthy of ~
+N1,にあって,at; on; during; in the condition of ~
+N1,に引き換え,compared to; in contrast to; unlike ~
+N1,に至る / に至った,leads to; come to a conclusion
+N1,に至るまで,as far as; everything from ... to ~
+N1,に至っても,even if; although something ~
+N1,に至っては,when it comes to; as for ~
+N1,に言わせれば,if you ask; if one may say ~
+N1,に限ったことではない,not limited to only ~
+N1,にかかっては /にかかったら / にかかると / かかれば,"when handled by (N), becomes a different result"
+N1,にかかっている,depending on ~
+N1,にかこつけて,to use as a pretext; to use as an excuse
+N1,にかまけて,to be too busy; to focus only on ~
+N1,に難くない,easy to do; it’s not hard to ~
+N1,にまつわる,to be related to; to concern with ~
+N1,に則って,based on; according to ~
+N1,に先駆けて,prior to; being ahead of ~
+N1,に忍びない,cannot bring oneself (to do)
+N1,にしたところで /としたところで,even if; even supposing that ~
+N1,にして,"at/on/under conditions (time, position)"
+N1,に即して,according to; to be based on ~
+N1,に耐える / に耐えない,worth doing; cannot bear doing ~
+N1,に足らない/に足りない,cannot; not worthy; not worth doing ~
+N1,に足る / に足りる,can do; worthy; worth doing
+N1,に照らして,according to; in view of; in light of ~
+N1,にとどまらず,not limited to; not only… but also ~
+N1,には無理がある,difficult to do; is unreasonable
+N1,によらず,regardless of ~
+N1,に〜を重ねて,success after continuous (effort)
+N1,にもほどがある,to go too far
+N1,にも増して,more than…; above ~
+N1,には当たらない,it’s not worth; there’s no need to ~
+N1,には及ばない,there is no need to; no match for ~
+N1,の至り,utmost; extremely ~
+N1,の極み,utmost; extremely ~
+N1,のなんのって,extremely ~ (cannot express in words)
+N1,のやら / ものやら /ことやら,I wonder..; unsure; I don’t know ~
+N1,のやら〜のやら,or ~ (I don't know)
+N1,を踏まえて,to be based on; to take into account ~
+N1,を経て,through; by way of; after; via ~
+N1,を控えて,to be soon; the time has come to ~
+N1,をいいことに,to take advantage of ~
+N1,を顧みず / も顧みず,despite; regardless of ~
+N1,を限りに,starting from; the last time
+N1,を兼ねて,also for the purpose of ~
+N1,を皮切りに,one after another; starting with ~
+N1,を機に,as an opportunity/chance to ~
+N1,を禁じ得ない,can’t help but; can’t refrain from ~
+N1,をものともせずに,in defiance; not losing to/worrying about ~
+N1,をもって /をもちまして,by means of; with; on / at / as of (time)
+N1,をおいて〜ない,"can only be; no alternative, only ~"
+N1,を押して /を押し切って,to overcome (opposition)
+N1,を境に,since ~ (indicates large change)
+N1,を余儀なくされる,forced to do something (no choice)
+N1,をよそに,despite; without regards to ~
+N1,を前提として,with the intention to; on the condition
+N1,思いをする,to think; to feel ~
+N1,折に,when; at the time; on the occasion ~
+N1,およそ,about; roughly; generally; completely ~
+N1,さ,ending particle; indicates assertion
+N1,さも,"really (seem, appear, etc.); truly; as if ~"
+N1,さもないと,otherwise; or else; if not ~
+N1,さぞ,surely; certainly; no doubt; indeed ~
+N1,始末だ,in the end; as a result (negative)
+N1,そばから,as soon as; right after ~
+N1,そびれる,to miss a chance; to fail to do ~
+N1,損なう / 損ねる /損じる,to fail to; miss a chance
+N1,術がない,there is no way / means; cannot do ~
+N1,すら / ですら,even ~ (with emphasis)
+N1,た弾みに /た拍子に,"the moment [A], unintentionally caused something to happen"
+N1,たことにする /たことになる,pretend to; contrary to the truth ~
+N1,たところで,"even if; no matter (who, what, when...)"
+N1,たつもりはない,have no intention to / didn't mean to ~
+N1,ただ〜のみだ,can do nothing but; only ~
+N1,ためしがない,is never the case; have never heard of ~
+N1,たら最後 / たが最後,if you do... negative result
+N1,たら〜たで,if / in the case... of course / should ~
+N1,たら〜ところだ,"if... (counterfactual), then would be ~"
+N1,たりとも,not even; not any ~
+N1,たるもの / たる,(that) which is; in capacity of ... should
+N1,て敵わない,can't bear to; unable to; troublesome to
+N1,てからというもの,ever since ~
+N1,てみせる,I’ll do my best; I'll show you ~
+N1,てしかるべきだ,should; appropriate; natural to do ~
+N1,て済むことではない,~ is not enough to solve the problem
+N1,てやまない,always; never stop; can’t help but ~
+N1,手前,considering; before; one’s standpoint
+N1,てもどうにもならない,it's no use; can't do anything
+N1,ても差し支えない,can ~; it’s okay if ~ (compromise)
+N1,ても知らない,if continue... you'll end up / I don't care
+N1,と相まって,"together with..., more ~"
+N1,とあれば,if it is the case that; if ~
+N1,とあって,due to the fact that; because of ~
+N1,とばかりに,as if to say; as though~
+N1,といえども,even if; even though; despite ~
+N1,と言えなくもない,it can also be said that ~
+N1,といい〜といい,both ... and; whether it be ... or ~
+N1,といったらない,extremely; nothing more ... than this
+N1,という,all; every single ~ (no exceptions)
+N1,というか〜というか,or rather; I mean ~
+N1,というもの,during; for; since; over a period of time
+N1,というところだ /といったところだ,at the most; no more than; roughly ~
+N1,というわけだ,that's why; no wonder ~
+N1,というわけではない,it’s not that; it doesn’t mean that ~
+N1,といわず〜といわず,"both; not only A or B, but (overall) ~"
+N1,ときている,because of ~
+N1,とみると,"as soon as one realizes ..., then ~"
+N1,と見るや,at the sight of; after confirming ~
+N1,となると / となれば,when it comes to; in such a case
+N1,とされる,is considered to; it is said that ~
+N1,ときたら,when it comes to; concerning ~
+N1,ところを,although (it is a certain time/condition)
+N1,ともあろうものが,of all people... (surprise)
+N1,ともなく / ともなしに,somehow; without knowing/thinking
+N1,ともすれば,apt to (do); tend to; liable to; prone to ~
+N1,とも〜とも,unable to draw a conclusion/ judge
+N1,とりわけ,especially; above all ~
+N1,としたことが,"of all people, who would have thought?"
+N1,とっさに,at once; right away; promptly
+N1,とて,even; even if/though ~
+N1,とは,I was surprised that; the fact that ~
+N1,とはいえ,though; although; nonetheless
+N1,とは比べものにならない,can't compare with ~
+N1,とは打って変わって/ とは打って変わり,unlike; very different from ~
+N1,つ〜つ,and ~ (indicates 2 contrasting actions)
+N1,尽くす,to use up (completely)
+N1,ってば / ったら,speaking of; I told you already
+N1,うちに入らない,not really; can't be regarded as ~
+N1,わ,feminine sentence ending particle
+N1,はどうであれ,however; whatever ~
+N1,はおろか,let alone; needless to say ~
+N1,はさておき,setting aside ~
+N1,はそっちのけで /をそっちのけで,ignoring (one thing) for (another)
+N1,わ〜わで,and (list neg. things happening at same time)
+N1,や否や,as soon as; the moment ~
+N1,やしない,"should do, but don't; there's no way ~"
+N1,やれ〜やれ,give 2 representative examples (negative)
+N1,ようが / ようと,even if; no matter how/what ~
+N1,ようが〜ようが /ようと〜ようと,no matter; whether; even if [A] or [B]
